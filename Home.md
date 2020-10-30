@@ -1,1 +1,1 @@
-Welcome to the CovidCarnival wiki!
+# Welcome to CovidCarnival, we hope you enjoy the trip !
