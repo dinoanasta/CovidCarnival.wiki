@@ -1,12 +1,12 @@
 # General
 
-## [Home](Home)	
+ [Home](Home)	
 
-## [Gameplay](Gameplay)	
+ [Gameplay](Gameplay)	
 
 # Gallery
 
-## [Screenshots](Screenshots)
+ [Screenshots](Screenshots)
 
-## [Videos](Videos)	
+ [Videos](Videos)	
 	
