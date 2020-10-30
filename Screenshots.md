@@ -10,5 +10,5 @@
 ### Level 2
 ![![Alt text](GitHubResources/Level2.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level2.png)
 
-### Level 3
-![![Alt text](GitHubResources/Level3.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level3.png)
+### Level 3 (using First Person Shooter view)
+![![Alt text](GitHubResources/Level3FPS.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level3FPS.png)
