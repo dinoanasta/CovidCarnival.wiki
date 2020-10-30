@@ -1,11 +1,11 @@
-# HOME
+# Home
 
- [WELCOME](WELCOME)	
+ [Welcome](Welcome)	
 
- [GAMEPLAY](GAMEPLAY)	
+ [Gameplay](Gameplay)	
 
-# GALLERY
- [SCREENSHOTS](SCREENSHOTS)
+# Gallery
+ [Screenshots](Screenshots)
 
- [VIDEOS](VIDEOS)	
+ [Videos](Videos)	
 	
