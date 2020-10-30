@@ -1,11 +1,12 @@
-# Home
+# General
 
- [Welcome](Welcome)	
+## [Home](Home)	
 
- [Gameplay](Gameplay)	
+## [Gameplay](Gameplay)	
 
 # Gallery
- [Screenshots](Screenshots)
 
- [Videos](Videos)	
+## [Screenshots](Screenshots)
+
+## [Videos](Videos)	
 	
