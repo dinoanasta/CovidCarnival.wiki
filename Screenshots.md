@@ -1,14 +1,14 @@
-### Main Environment (without prizes)
+# Main Environment (without prizes)
 ![![Alt text](GitHubResources/Environment.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Environment.png)
 
-### Main Environment (with prizes)
+# Main Environment (with prizes)
 ![![Alt text](GitHubResources/EnvironmentWithPrizes.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/EnvironmentWithPrizes.png)
 
-### Level 1
+# Level 1
 ![![Alt text](GitHubResources/Level1.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level1.png)
 
-### Level 2
+# Level 2
 ![![Alt text](GitHubResources/Level2.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level2.png)
 
-### Level 3 (using First Person Shooter view)
+# Level 3 (using First Person Shooter view)
 ![![Alt text](GitHubResources/Level3FPS.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level3FPS.png)
