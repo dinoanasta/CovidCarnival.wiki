@@ -13,7 +13,7 @@
 # Level 3 (using First Person Shooter view)
 ![![Alt text](GitHubResources/Level3FPS.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level3FPS.png)
 
-# Win
+# End of Game
 ![![Alt text](GitHubResources/WinScreen.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/WinScreen.png)
 
 # Bonus Level
