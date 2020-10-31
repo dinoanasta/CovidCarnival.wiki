@@ -12,3 +12,12 @@
 
 # Level 3 (using First Person Shooter view)
 ![![Alt text](GitHubResources/Level3FPS.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Level3FPS.png)
+
+# Win
+![![Alt text](GitHubResources/WinScreen.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/WinScreen.png)
+
+# Bonus Level
+![![Alt text](GitHubResources/Bonus.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Bonus.png)
+
+# Credits
+![![Alt text](GitHubResources/Credits.png?raw=true "Title")](https://github.com/dinoanasta/CovidCarnival/blob/master/GitHubResources/Credits.png)
