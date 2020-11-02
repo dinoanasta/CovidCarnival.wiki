@@ -7,6 +7,4 @@
 # Gallery
 
  [Screenshots](Screenshots)
-
- [Videos](Videos)	
 	
